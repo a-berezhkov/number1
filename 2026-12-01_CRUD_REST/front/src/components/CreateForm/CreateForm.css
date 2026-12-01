@@ -1,0 +1,9 @@
+.create-form {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+
+.create-form button[type=submit] {
+    margin: 10px 0;
+}
