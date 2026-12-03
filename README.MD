@@ -22,22 +22,22 @@ React — это JavaScript библиотека для создания пол�
 #### Компонент
 **Компонент** — это независимая, повторно используемая часть кода, которая описывает часть пользовательского интерфейса. Компоненты могут быть функциональными или классовыми и могут содержать состояние и методы жизненного цикла.
 
-Смотри полную документацию: [Компоненты и Props](number1/docs/components.md)
+Смотри полную документацию: [Компоненты и Props](./docs/components.md)
 
 #### Props (Свойства)
 **Props** (properties, свойства) — это способ передачи данных в компонент. Они похожи на параметры функции.
 
-Смотри полную документацию: [Компоненты и Props](number1/docs/components.md)
+Смотри полную документацию: [Компоненты и Props](./docs/components.md)
 
 #### Virtual DOM
 **Virtual DOM** — это концепция, используемая в React для оптимизации обновления пользовательского интерфейса. Вместо того чтобы напрямую изменять реальный DOM, React создает виртуальное представление DOM в памяти и сравнивает его с предыдущим состоянием, чтобы определить минимальные изменения.
 
-Смотри полную документацию: [Virtual DOM](number1/docs/virtual-dom.md)
+Смотри полную документацию: [Virtual DOM](./docs/virtual-dom.md)
 
 #### State (Состояние)
 **State** — это объект, который хранит данные, которые могут изменяться со временем и влиять на отображение компонента.
 
-Смотри полную документацию: [State в React](number1/docs/state.md)
+Смотри полную документацию: [State в React](./docs/state.md)
 
 ---
 
@@ -53,7 +53,7 @@ setCount(count + 1);                    // Прямое обновление
 setCount(prevCount => prevCount + 1);   // Лучший способ
 ```
 
-Смотри полную документацию: [State в React](number1/docs/state.md)
+Смотри полную документацию: [State в React](./docs/state.md)
 
 ---
 
@@ -77,7 +77,7 @@ useEffect(() => {
 }, [dependency]);
 ```
 
-Смотри полную документацию: [useEffect Hook](number1/docs/use-effect.md)
+Смотри полную документацию: [useEffect Hook](./docs/use-effect.md)
 
 ---
 
@@ -99,7 +99,7 @@ function reducer(state, action) {
 }
 ```
 
-Смотри полную документацию: [useReducer Hook](number1/docs/use-reducer.md)
+Смотри полную документацию: [useReducer Hook](./docs/use-reducer.md)
 
 ---
 
@@ -127,7 +127,7 @@ https://example.com:443/search?q=javascript&lang=ru#results
 │      └───────────────────────────────────────────── Scheme (протокол)
 ```
 
-Смотри полную документацию: [URI, URL и URN](number1/docs/uri-url.md)
+Смотри полную документацию: [URI, URL и URN](./docs/uri-url.md)
 
 ---
 
@@ -165,7 +165,7 @@ REST — это архитектурный стиль для разработк�
 
 6. Расширяемость API
 
-Смотри полную документацию: [REST](number1/docs/REST.md)
+Смотри полную документацию: [REST](./docs/REST.md)
 
 ---
 
@@ -252,7 +252,7 @@ SOLID — набор из пяти принципов для создания г
 5. **D** — Dependency Inversion (Инверсия зависимостей)
    Зависи от абстракций, а не от конкретных реализаций
 
-Смотри полную документацию: [SOLID](number1/docs/solid.md)
+Смотри полную документацию: [SOLID](./docs/solid.md)
 
 ---
 
@@ -322,7 +322,7 @@ console.log(counter()); // 2
 console.log(counter()); // 3
 ```
 
-Смотри полную документацию: [Замыкания](number1/docs/closures.md)
+Смотри полную документацию: [Замыкания](./docs/closures.md)
 
 ---
 
@@ -355,7 +355,7 @@ async function loadUsers() {
 loadUsers();
 ```
 
-Смотри полную документацию: [Асинхронность в JavaScript](number1/docs/async.md)
+Смотри полную документацию: [Асинхронность в JavaScript](./docs/async.md)
 
 ---
 
@@ -395,29 +395,29 @@ console.log('3. End');                // Синхронный код
 // 4. setTimeout
 ```
 
-Смотри полную документацию: [Микро- и макротаски](number1/docs/microtasks-macrotasks.md)
+Смотри полную документацию: [Микро- и макротаски](./docs/microtasks-macrotasks.md)
 
 ---
 
 ## Локальная документация
 
-Подробная документация по всем темам находится в папке `number1/docs/`:
+Подробная документация по всем темам находится в папке `docs/`:
 
 | Файл | Описание |
 |------|---------|
-| [components.md](number1/docs/components.md) | Компоненты и Props в React |
-| [state.md](number1/docs/state.md) | State (состояние) в React |
-| [use-effect.md](number1/docs/use-effect.md) | useEffect Hook |
-| [use-reducer.md](number1/docs/use-reducer.md) | useReducer Hook |
-| [async.md](number1/docs/async.md) | Асинхронность (Promise, Fetch, async/await) |
-| [closures.md](number1/docs/closures.md) | Замыкания в JavaScript |
-| [oop.md](number1/docs/oop.md) | ООП в JavaScript |
-| [dom.md](number1/docs/dom.md) | Работа с DOM |
-| [virtual-dom.md](number1/docs/virtual-dom.md) | Virtual DOM в React |
-| [uri-url.md](number1/docs/uri-url.md) | URI, URL и URN |
-| [REST.md](number1/docs/REST.md) | REST API |
-| [solid.md](number1/docs/solid.md) | SOLID принципы |
-| [microtasks-macrotasks.md](number1/docs/microtasks-macrotasks.md) | Микро- и макротаски |
+| [components.md](./docs/components.md) | Компоненты и Props в React |
+| [state.md](./docs/state.md) | State (состояние) в React |
+| [use-effect.md](./docs/use-effect.md) | useEffect Hook |
+| [use-reducer.md](./docs/use-reducer.md) | useReducer Hook |
+| [async.md](./docs/async.md) | Асинхронность (Promise, Fetch, async/await) |
+| [closures.md](./docs/closures.md) | Замыкания в JavaScript |
+| [oop.md](./docs/oop.md) | ООП в JavaScript |
+| [dom.md](./docs/dom.md) | Работа с DOM |
+| [virtual-dom.md](./docs/virtual-dom.md) | Virtual DOM в React |
+| [uri-url.md](./docs/uri-url.md) | URI, URL и URN |
+| [REST.md](./docs/REST.md) | REST API |
+| [solid.md](./docs/solid.md) | SOLID принципы |
+| [microtasks-macrotasks.md](./docs/microtasks-macrotasks.md) | Микро- и макротаски |
 
 ---
 
@@ -465,7 +465,7 @@ console.log('3. End');                // Синхронный код
 
 ## Советы для обучения
 
-1. Прочитай локальную документацию в папке `number1/docs/`
+1. Прочитай локальную документацию в папке `docs/`
 2. Посмотри примеры кода для каждой темы
 3. Практикуйся с кодом — создавай собственные проекты
 4. Используй React DevTools для отладки
