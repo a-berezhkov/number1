@@ -7,11 +7,11 @@
 
 export default function reducer(state, action) {
   console.log(state, action);
-  
+
   switch (action.type) {
     case "load":
       console.log(action.payload);
-      
+
       return action.payload; // payload = [{}, {} ]
 
     case "create":

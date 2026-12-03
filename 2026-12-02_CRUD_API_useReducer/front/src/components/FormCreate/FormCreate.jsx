@@ -15,7 +15,7 @@ function FormCreate({ dispatch }) {
 
     const newItem = await create({ name, price, description: desc });
      // reducer(items, { type: "create", payload: newItem })
-   //  setItems((prevItems) => [...prevItems, newItem]);
+    setItems((prevItems) => [...prevItems, newItem]);
     dispatch({type: "create", payload: newItem})
   };
 
