@@ -1,6 +1,11 @@
 import { useContext, useState } from "react";
 import UsersAPI from "../UsersApi";
 import { AuthContext } from "../../../app/context/AuthContext";
+import {
+  setAccessToken,
+  setRefreshToken,
+  setStorageUser,
+} from "../../../lib/userStorage";
 
 function LoginForm() {
   const [email, setEmail] = useState("");
@@ -16,14 +21,15 @@ function LoginForm() {
       return;
     }
 
-    const data = await UsersAPI.login( email, password);
-    setUser(data);
+    const data = await UsersAPI.login(email, password);
+    setStorageUser(data.user);
+    setAccessToken(data.accessToken);
+    setRefreshToken(data.refreshToken);
+    setUser(data.user);
   };
 
   return (
     <form onSubmit={onSubmitHandler}>
-      
-
       <label htmlFor="email">Email </label>
       <input
         type="text"
@@ -41,9 +47,6 @@ function LoginForm() {
         value={password}
         onChange={(e) => setPassword(e.target.value)}
       ></input>
-
- 
-       
 
       <button type="submit">Login </button>
     </form>

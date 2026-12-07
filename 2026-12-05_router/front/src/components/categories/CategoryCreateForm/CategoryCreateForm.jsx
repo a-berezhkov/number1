@@ -1,26 +1,30 @@
-import { useContext, useState } from "react";
+import { useState } from "react";
 import CategoriesAPI from "../CategoriesAPI";
-import { AuthContext } from "../../../app/context/AuthContext";
 
-function CategoryCreateForm() {
+function CategoryCreateForm({ setCategories }) {
   const [name, setName] = useState("");
+  const [description, setDescription] = useState("");
 
-  const {user} = useContext(AuthContext)
-
-  const onSubmitHandler = async(e) => {
-    e.preventDefault()
+  const onSubmitHandler = async (e) => {
+    e.preventDefault();
 
     // Нет нормальной валидации !!!!!!
-    const data = await CategoriesAPI.createCategory(name, user?.accessToken)
-    console.log(data);
-    // ЭТИ данные положить в состояние 
-    
-
-  }
+    const data = await CategoriesAPI.createCategory(name, description);
+    setCategories((prevCategories) => [...prevCategories, data]);
+  };
 
   return (
     <form onSubmit={onSubmitHandler}>
-      <input type="text" value={name} onChange={(e) => setName(e.target.value)}></input>
+      <input
+        type="text"
+        value={name}
+        onChange={(e) => setName(e.target.value)}
+      ></input>
+        <input
+        type="text"
+        value={description}
+        onChange={(e) => setDescription(e.target.value)}
+      ></input>
       <button> Create</button>
     </form>
   );
